@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: ibus-anthy 1.5.16\n"
 "Report-Msgid-Bugs-To: https://github.com/ibus/ibus-anthy/issues\n"
 "POT-Creation-Date: 2025-02-17 17:13+0900\n"
-"PO-Revision-Date: 2026-11-03 05:18+0000\n"
+"PO-Revision-Date: 2026-12-16 09:18+0000\n"
 "Last-Translator: hsu zangmen <chzang55@gmail.com>\n"
 "Language-Team: Chinese (Traditional) <https://translate.fedoraproject.org/"
 "projects/ibus/ibus-anthy/zh_TW/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: data/ibus-anthy.appdata.xml.in:8
 msgid "Japanese input method"
@@ -128,32 +128,32 @@ msgstr "寬體拉丁字體"
 #: engine/python3/engine.py:936 engine/python3/engine.py:960
 #: setup/python2/main.py:408 setup/python3/main.py:412
 msgid "Typing method"
-msgstr ""
+msgstr "輸入方式"
 
 #: engine/python2/engine.py:401 engine/python3/engine.py:402
 msgid "Switch typing method"
-msgstr ""
+msgstr "切換輸入方式"
 
 #: engine/python2/engine.py:411 engine/python3/engine.py:412
 #: setup/python2/setup.ui:71 setup/python3/setup.ui:71
 msgid "Romaji"
-msgstr ""
+msgstr "羅馬拼音"
 
 #: engine/python2/engine.py:420 engine/python3/engine.py:421
 #: setup/python2/setup.ui:74 setup/python3/setup.ui:74
 msgid "Kana"
-msgstr "考納斯"
+msgstr "假名"
 
 #: engine/python2/engine.py:429 engine/python3/engine.py:430
 #: setup/python2/setup.ui:77 setup/python3/setup.ui:77
 msgid "Thumb shift"
-msgstr ""
+msgstr "拇指移位"
 
 #: engine/python2/engine.py:462 engine/python2/engine.py:994
 #: engine/python3/engine.py:463 engine/python3/engine.py:989
 #: setup/python2/main.py:411 setup/python3/main.py:415
 msgid "Segment mode"
-msgstr ""
+msgstr "區段模式"
 
 #: engine/python2/engine.py:468 engine/python3/engine.py:469
 msgid "Switch conversion mode"
